@@ -10,6 +10,15 @@ firmware, not on an unmodified PSP.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-chapter-select.png" alt="Chapter select" width="49%">
+  <img src="docs/screenshots/03-live-select.png" alt="Live select" width="49%">
+  <img src="docs/screenshots/04-profile.png" alt="Profile" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
